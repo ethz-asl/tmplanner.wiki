@@ -13,7 +13,7 @@ Simulation demos for both packages are provided in the Gazebo-based [RotorS](htt
 ### Subscribed Topics
 
 * `odometry` ([nav_msgs/Odometry](http://docs.ros.org/jade/api/nav_msgs/html/msg/Odometry.html)) - odometry received from the UAV.
-* `image` ([sensor_msgs/Image])(http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)) (`tmplanner_continuous`) - on-board camera images for continuous variable mapping.
+* `image` ([sensor_msgs/Image](http://docs.ros.org/api/sensor_msgs/html/msg/Image.html)) (`tmplanner_continuous`) - on-board camera images for continuous variable mapping.
 * `pose_array_measurements` ([geometry_msgs/PoseArray](http://docs.ros.org/api/geometry_msgs/html/msg/PoseArray.html)) (`tmplanner_discrete`) - list of target (e.g. AprilTag) detections received for discrete variable mapping.
 
 ## Published Topics
