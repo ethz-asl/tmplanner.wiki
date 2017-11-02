@@ -21,4 +21,4 @@ Simulation demos for both packages are provided in the Gazebo-based [RotorS](htt
 * `path_segments` (planning_msgs/PolynomialTrajectory4D) - optimized path segments of the next finite-horizon path to go to the trajectory sampler, which interfaces with the controller.
 * `path_points_marker` ([visualization_msgs/Marker](http://docs.ros.org/jade/api/visualization_msgs/html/msg/Marker.html))- rviz markers for waypoints along the next path (points).
 * `polynomial_markers` ([visualization_msgs/MarkerArray](http://docs.ros.org/jade/api/visualization_msgs/html/msg/MarkerArray.html)) - rviz marker for polynomial paths (line).
-* `grid_map` ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html (`tmplanner_discrete`) - occupancy map visualization of terrain for discrete variable mapping.
+* `grid_map` ([nav_msgs/OccupancyGrid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html)) (`tmplanner_discrete`) - occupancy map visualization of terrain for discrete variable mapping.
