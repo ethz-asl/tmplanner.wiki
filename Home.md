@@ -54,4 +54,4 @@ http://flourish-project.eu
 
 Feedback is more than welcome! You can contact the maintainer for any question or remark:
 * Marija Popović, mpopovic@ethz.ch  
-**Affiliation**: Autonomous Systems Lab, ETH Zurich
+**Affiliation**: Autonomous Systems Lab., ETH Zurich
