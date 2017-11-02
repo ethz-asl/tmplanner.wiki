@@ -13,6 +13,8 @@ The planning algorithm operates in a finite-horizon fashion, alternating between
 
 Please use the sidebar on the right to navigate through the Wiki.
 
+<p align="center"><img src="https://preview.ibb.co/n7Q7OG/vlcsnap_2017_11_02_21h35m04s545.png" width="400" /></p>
+
 ***
 
 ## Bibliography
