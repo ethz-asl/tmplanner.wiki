@@ -7,6 +7,8 @@ The following is a list of parameters expected by `tmplanner` and their types. B
 * `map_resolution_x`: map resolution in the x-direction (width) [m/cell] (double)
 * `map_resolution_y`: map resolution in the y-direction (height) [m/cell] (double)
 * `frame_id`: name of the map reference frame (string)
+* `T_W_MAP`: transformation from the world to the map reference frame (4x4 matrix, see `parameters/transform_world_map.yaml`)
+
 ##### `tmplanner_discrete`
 * `upper_threshold`, `lower_threshold`: upper/lower occupancy probability thresholds (doubles, range: 0.0 - 1.0)
 ##### `tmplanner_continuous`
@@ -29,6 +31,8 @@ The following is a list of parameters expected by `tmplanner` and their types. B
 ### Sensor parameters
 * `measurement_frequency`: frequency at which measurements are taken [Hz] (double)
 * `fov_angle_x`, `fov_angle_y`: camera field of view angles [deg] (double)
+* `T_IMU_CAM`: extrinsic camera calibration; transformation from the IMU to the camera reference frame (4x4 matrix, see `parameters/camera_calib.yaml`)
+* `intrinsics_matrix`: intrinsic camera calibration (vector of doubles)
 ##### `tmplanner_discrete`
 * `saturation_height`: maximum altitude for receiving valid sensor measurements [m] (double)
 * `true_positive_coeffs`: polynomial coefficients for the true positive classification curve - P(occ|occ) - in descending order (vector of doubles)
