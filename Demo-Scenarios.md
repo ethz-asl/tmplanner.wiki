@@ -6,7 +6,7 @@ In this repository, we provide illustrative demos of both discrete (binary) and 
 
 #### `tmplanner_discrete`
  
-For discrete variable mapping, we provide a 4x4m demo environments using AprilTags on the ground to represent "targets". The target occupancy is mapped using the tag pose detections output from the [apriltags_ros](https://github.com/RIVeR-Lab/apriltags_ros) AprilTag detector. To change the target feature for mapping, please modify the `updateMapFromPoseArray` function in `grid_map.cpp` accordingly, or create your own map update function following this skeleton.
+For discrete variable mapping, we provide a 4x4m demo environments using AprilTags on the ground to represent "targets". The target occupancy is mapped using the tag pose detections output from the AprilTag detector provided by the [apriltags_ros](https://github.com/RIVeR-Lab/apriltags_ros) package. To change the target feature for mapping, please modify the `updateMapFromPoseArray` function in `grid_map.cpp` accordingly, or create your own map update function following this skeleton.
 
 <p align="center"><img src="https://preview.ibb.co/dDgftG/Screenshot_from_2017_11_02_16_05_09.png" width="400" /></p>
 
