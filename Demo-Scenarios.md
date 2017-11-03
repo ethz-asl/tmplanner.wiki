@@ -8,7 +8,7 @@ In this repository, we provide illustrative demos of both discrete (binary) and 
  
 For discrete variable mapping, we provide a 4x4m demo environments using AprilTags on the ground to represent "targets". The target occupancy is mapped using the tag pose detections output from the AprilTag detector provided by the [apriltags_ros](https://github.com/RIVeR-Lab/apriltags_ros) package. To change the target feature for mapping, please modify the `updateMapFromPoseArray` function in `grid_map.cpp` accordingly, or create your own map update function following this skeleton.
 
- > **Note**: For now, `tmplanner_discrete` is only capable of mapping a binary variable (e.g. AprilTag presence) using an occupancy map-based representation. In the future, we plan to extend the software to handle multi-label classifications.
+ > **Note**: For now, `tmplanner_discrete` is only capable of mapping a binary variable (e.g. AprilTag presence) using an occupancy map-based representation. In the future, we plan to extend the software to handle multi-label classifications, and add image data inputs.
 
 <p align="center"><img src="https://preview.ibb.co/dDgftG/Screenshot_from_2017_11_02_16_05_09.png" width="400" /></p>
 
@@ -43,4 +43,5 @@ The following steps outline the terminal commands to run an example for mapping 
   ```
  $ rosservice call /start_planning
  ```
+
 You should now be able to see the UAV moving in the Gazebo window as the planning routine is executed. The planned paths can be visualized using the ROS package [rviz](http://wiki.ros.org/rviz) by following the instructions [here](https://github.com/ethz-asl/tmplanner/wiki/Visualization).
