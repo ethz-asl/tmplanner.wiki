@@ -44,4 +44,4 @@ The following steps outline the terminal commands to run an example for mapping 
  $ rosservice call /start_planning
  ```
 
-You should now be able to see the UAV moving in the Gazebo window as the planning routine is executed. The planned paths can be visualized using the ROS package [rviz](http://wiki.ros.org/rviz) by following the instructions [here](https://github.com/ethz-asl/tmplanner/wiki/Visualization).
+You should now be able to see the UAV moving in the Gazebo window as the finite-horizon planning routine is executed. The planned paths can be visualized using the ROS package [rviz](http://wiki.ros.org/rviz) by following the instructions [here](https://github.com/ethz-asl/tmplanner/wiki/Visualization).
