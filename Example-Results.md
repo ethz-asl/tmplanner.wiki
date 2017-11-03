@@ -19,7 +19,7 @@ I. Sa, M. Kamel, R. Khanna, M. Popovic, J. Nieto and R. Siegwart, **"Dynamic Sys
 
 ***
 
-### `tmplanner_continuous`
+#### `tmplanner_continuous`
 
 Our framework was used to gather visual information about a farmland area with patchy distributions of vegetation. We chose to map hue channel from the images recorded by the on-board camera, as we found it to be the most distinguishable feature. The video below shows the planning procedure in action.
 
@@ -29,7 +29,7 @@ alt="Demonstration video" width="600" border="10"/></a></p>
 
 The figures below show the evolution of the area map over time as measurements are collected.
 
-<p align="center"><img src="https://preview.ibb.co/jyL8Xb/Screenshot_from_2017_09_25_00_28_56.png" width="600" /><img src="https://image.ibb.co/mSz7Qw/Screenshot_from_2017_09_25_00_36_13.png" width="110" /></p>
+<p align="center"><img src="https://preview.ibb.co/jyL8Xb/Screenshot_from_2017_09_25_00_28_56.png" width="500" /><img src="https://image.ibb.co/mSz7Qw/Screenshot_from_2017_09_25_00_36_13.png" width="110" /></p>
 
 Finally, the plot below shows how the uncertainty of the map (measured by the trace of the covariance matrix) reduces during the mission.
 
