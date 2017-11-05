@@ -73,7 +73,7 @@ Marija Popović, Teresa Vidal-Calleja, Gregory Hitz, Inkyu Sa, Roland Siegwart, 
 
 ```
 
-### Highlight
+### Highlight: Evaluation Against Coverage Planning
 
 To evaluate our algorithms, we conducted a comparison against traditional fixed-altitude "lawnmower" coverage planning. The images below shows a screenshot of a MATLAB-based simulation for an active weed classification (discrete variable monitoring) task in precision agriculture. The pyramid in the figures shows the camera footprint, and the weed occupancy map at a particular instant during the mission is rendered. The plot depicts the variations in map entropy (uncertainty) over time. For this task, the results show that our approach produces a map with 45% lower entropy of the coverage path in the same amount of time. 
 
