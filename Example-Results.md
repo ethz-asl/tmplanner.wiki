@@ -35,6 +35,8 @@ Finally, the plot below shows how the uncertainty of the map (measured by the tr
 
 <p align="center"><img src="https://preview.ibb.co/b94fdG/Screenshot_from_2017_11_03_12_46_52.png" width="400" /></p>
 
+These visualizations were produced using the logging tools available in the repository, described [here](https://github.com/ethz-asl/tmplanner/wiki/Logging).
+
 
 ***
 
