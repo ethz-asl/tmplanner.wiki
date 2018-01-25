@@ -1,8 +1,8 @@
-In this repository, we provide illustrative demos of both discrete (binary) and continuous target variable terrain monitoring in the Gazebo-based [RotorS](https://github.com/ethz-asl/rotors_simulator/wiki) environment. The simulation set-up includes a rotorcraft-type UAV equipped with a downward-facing camera, as per the algorithms' problem formulation.
+In this repository, we provide illustrative demos of both discrete (binary) and continuous target variable terrain monitoring in the Gazebo-based [RotorS](https://github.com/ethz-asl/rotors_simulator/wiki) environment. The simulation set-up includes a rotorcraft-type UAV equipped with a downward-facing camera (AscTec Firefly), as per the algorithms' problem formulation.
 
 ***
 
-## Simulation environments
+## Simulation environments<
 
 #### `tmplanner_discrete`
  
@@ -41,7 +41,7 @@ The following steps outline the terminal commands to run an example for mapping 
  3. Initialize the planning routine via the rosservice:
  
   ```
- $ rosservice call /start_planning
+ $ rosservice call /firefly/start_planning
  ```
 
 You should now be able to see the UAV moving in the Gazebo window as the finite-horizon planning routine is executed. The planned paths can be visualized using the ROS package [rviz](http://wiki.ros.org/rviz) by following the instructions [here](https://github.com/ethz-asl/tmplanner/wiki/Visualization).
