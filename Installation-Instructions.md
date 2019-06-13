@@ -3,7 +3,7 @@ To install this package with [ROS Indigo](http://wiki.ros.org/indigo/Installatio
 1. Install additional system dependencies (swap kinetic for indigo as necessary):
 
 ```
-sudo apt-get install python-wstool python-catkin-tools ros-kinetic-cmake-modules libyaml-cpp-dev
+sudo apt-get install python-wstool python-catkin-tools ros-kinetic-cmake-modules libyaml-cpp-dev autoconf
 ```
 
 2. Set up a catkin workspace (if not already done):
